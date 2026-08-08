@@ -187,7 +187,7 @@ Default configuration works out of the box. The server will:
 | `search_unreal_api` | Search Unreal Python API documentation using BM25 |
 | `execute_unreal_python` | Execute Python code in Unreal Engine with safety validation |
 
-### PCG Tools (13 tools) - *Early Stage*
+### PCG Tools (14 tools) - *Early Stage*
 
 > **In Development**: PCG tools are functional but still being refined.
 
